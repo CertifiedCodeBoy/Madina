@@ -85,12 +85,12 @@ A fine-tuned conversational AI that handles:
 
 ## 🤖 ML Components
 
-| Feature | Model | Accuracy |
-|---------|-------|----------|
-| Issue photo classification | MobileNetV3 (transfer learning) | 91.3% |
-| Parking availability prediction | Random Forest | 87.6% |
-| Transit delay prediction | Gradient Boosting | 89.1% |
-| Personalized AQI health alerts | Rule-based + user profile ML | — |
+| Feature | Model |
+|---------|-------|
+| Issue photo classification | MobileNetV3 (transfer learning) |
+| Parking availability prediction | Random Forest |
+| Transit delay prediction | Gradient Boosting |
+| Personalized AQI health alerts | Rule-based + user profile ML |
 
 ---
 
